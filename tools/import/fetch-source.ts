@@ -24,6 +24,11 @@ export interface FetchedSource {
   author?: string;
   description?: string;
   imageUrl?: string;
+  /**
+   * A imagem da fonte, já descarregada para data/inbox/. Existe porque o URL de um CDN (o do
+   * Instagram, por exemplo) expira em dias e a sessão não o consegue abrir — o proxy bloqueia-o.
+   */
+  imageFile?: string;
   /** JSON-LD schema.org/Recipe, quando o site o publica. É a fonte mais fiável de todas. */
   recipe?: Record<string, unknown>;
   /** Texto legível da página, quando não há estrutura. */
@@ -239,11 +244,28 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const target = path.join(paths.inbox, `${name}.json`);
 
   fs.mkdirSync(paths.inbox, { recursive: true });
+
+  if (source.imageUrl) {
+    try {
+      const response = await fetch(source.imageUrl, { headers: { 'User-Agent': USER_AGENT } });
+      if (response.ok) {
+        const imageTarget = path.join(paths.inbox, `${name}.jpg`);
+        fs.writeFileSync(imageTarget, Buffer.from(await response.arrayBuffer()));
+        source.imageFile = rel(imageTarget);
+      } else {
+        source.notes.push(`A imagem respondeu ${response.status}; fica só o URL.`);
+      }
+    } catch (error) {
+      source.notes.push(`A imagem não desceu: ${(error as Error).message}`);
+    }
+  }
+
   fs.writeFileSync(target, `${JSON.stringify(source, null, 2)}\n`, 'utf8');
 
   console.log(`\n✓ ${rel(target)}`);
   console.log(`  via: ${source.via}`);
   if (source.title) console.log(`  título: ${source.title}`);
+  if (source.imageFile) console.log(`  imagem: ${source.imageFile}`);
   for (const note of source.notes) console.log(`  · ${note}`);
   console.log('');
 }
