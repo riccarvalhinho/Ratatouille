@@ -5,6 +5,10 @@ Receitas recolhidas de links, **em bruto**, à espera de serem normalizadas e re
 Nada aqui é uma receita. São despejos do que o site ou o vídeo deram: JSON-LD quando existe, ou
 metadados, ou o texto da página. Sem interpretação nenhuma.
 
+Quando a fonte tem imagem, vem também o ficheiro (`<nome>.jpg`), e não só o URL: os URLs dos CDN
+do Instagram e do Facebook expiram em dias, e a sessão não os consegue abrir. É daí que sai a
+fotografia da fonte (ADR 0006) — vista e recortada antes de ir para `media/recipes/`.
+
 ## Como chega aqui
 
 O workflow **Importar receita de um link** (Actions → executar com o URL) corre num runner do GitHub,
