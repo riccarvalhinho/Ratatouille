@@ -1,0 +1,195 @@
+{
+  "id": "bacalhau-cremoso-com-batata-doce",
+  "name": "Bacalhau cremoso com batata-doce",
+  "description": "Bacalhau em cubos refogado com cebola, alho e tomate, sobre rodelas de batata-doce, coberto com um molho de leite e gratinado com queijo.",
+  "narrative": "É um bacalhau com natas sem natas: o creme vem de leite magro engrossado com farinha, e a batata frita dá lugar a batata-doce cozida, que traz o doce que equilibra o sal do peixe. Começa-se pela batata, porque é o que mais demora — em rodelas, coze em água com sal enquanto o resto se faz. Na frigideira, cebola, alho e tomate refogam num fio de azeite, e depois entra o bacalhau já descongelado, temperado com pimenta, alho em pó e piri-piri, a cozinhar devagar cerca de um quarto de hora. Não leva sal nenhum: os cubos de bacalhau congelado já vêm demolhados e no ponto, e qualquer sal a mais nota-se no fim. Monta-se a travessa com a batata no fundo e o bacalhau por cima. O molho faz-se na mesma frigideira, para aproveitar o que ficou agarrado ao fundo; a farinha dissolve-se no leite ainda frio, antes de ir ao lume, porque deitada sobre leite quente faz grumos. Mexe-se sempre até ter a consistência de um creme, verte-se sobre o bacalhau, e o queijo ralado por cima vai gratinar ao forno — ou à air fryer, que faz o mesmo em menos tempo. A versão original é de uma nutricionista e usa leite magro e queijo light; com leite meio-gordo e queijo normal fica mais rico e faz-se igual.",
+  "image": "media/recipes/bacalhau-cremoso-com-batata-doce.jpg",
+  "imageCredit": {
+    "author": "Ana Cláudia Fernandes (@nutr.ana)",
+    "license": "Todos os direitos reservados",
+    "sourceUrl": "https://www.instagram.com/reel/DgLY1FIAw6z/"
+  },
+  "servings": 3,
+  "labels": [
+    "prato-principal",
+    "peixe",
+    "portuguesa",
+    "dia-a-dia"
+  ],
+  "methods": [
+    "tacho",
+    "frigideira",
+    "forno"
+  ],
+  "weight": "equilibrado",
+  "timing": {
+    "prepMinutes": 15,
+    "cookMinutes": 40,
+    "prepAhead": {
+      "minutes": 720,
+      "description": "Descongelar o bacalhau no frigorífico, de véspera"
+    }
+  },
+  "equipment": [
+    "placa",
+    "forno",
+    "tacho",
+    "frigideira",
+    "pirex",
+    "vara-de-arames",
+    "escorredor",
+    "descascador",
+    "ralador"
+  ],
+  "ingredients": [
+    {
+      "ref": "bacalhau-demolhado-congelado",
+      "quantity": 400,
+      "unit": "g",
+      "note": "em cubos, sem espinhas, descongelado"
+    },
+    {
+      "ref": "batata-doce",
+      "quantity": 500,
+      "unit": "g",
+      "note": "descascada, em rodelas de 1 cm"
+    },
+    {
+      "ref": "cebola",
+      "quantity": 1,
+      "unit": "un",
+      "note": "média, picada"
+    },
+    {
+      "ref": "dente-de-alho",
+      "quantity": 2,
+      "unit": "un",
+      "note": "picados"
+    },
+    {
+      "ref": "tomate",
+      "quantity": 1,
+      "unit": "un",
+      "note": "médio, em cubos; ou 10 tomates-cereja, aos quartos"
+    },
+    {
+      "ref": "leite",
+      "quantity": 450,
+      "unit": "ml",
+      "note": "magro"
+    },
+    {
+      "ref": "farinha-de-trigo",
+      "quantity": 2,
+      "unit": "csopa"
+    },
+    {
+      "ref": "queijo-ralado",
+      "unit": "qb",
+      "note": "light"
+    },
+    {
+      "ref": "azeite",
+      "unit": "qb"
+    },
+    {
+      "ref": "sal",
+      "unit": "qb"
+    },
+    {
+      "ref": "pimenta-preta",
+      "unit": "qb"
+    },
+    {
+      "ref": "alho-em-po",
+      "unit": "qb"
+    },
+    {
+      "ref": "piri-piri",
+      "unit": "qb"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cozer a batata-doce",
+      "text": "Rodelas em água a ferver com sal, até a faca entrar sem resistência. Ligar o forno a 200 °C entretanto.",
+      "durationMinutes": 15,
+      "ingredientRefs": [
+        "batata-doce",
+        "sal"
+      ]
+    },
+    {
+      "title": "Refogar a cebola, o alho e o tomate",
+      "text": "Num fio de azeite, em lume médio, até a cebola ficar translúcida.",
+      "durationMinutes": 5,
+      "ingredientRefs": [
+        "azeite",
+        "cebola",
+        "dente-de-alho",
+        "tomate"
+      ]
+    },
+    {
+      "title": "Cozinhar o bacalhau",
+      "text": "Cubos para a frigideira com pimenta, alho em pó e piri-piri. Sem sal. Lume médio-brando, a mexer de vez em quando.",
+      "durationMinutes": 15,
+      "ingredientRefs": [
+        "bacalhau-demolhado-congelado",
+        "pimenta-preta",
+        "alho-em-po",
+        "piri-piri"
+      ]
+    },
+    {
+      "title": "Montar a travessa",
+      "text": "Batata-doce escorrida no fundo da travessa, o bacalhau com o refogado por cima. A frigideira não se lava.",
+      "durationMinutes": 3,
+      "ingredientRefs": [
+        "batata-doce",
+        "bacalhau-demolhado-congelado"
+      ]
+    },
+    {
+      "title": "Fazer o molho",
+      "text": "Na mesma frigideira, fora do lume, dissolver a farinha no leite frio com a vara de arames. Lume médio com sal, pimenta e alho em pó, a mexer sempre até ficar com textura de creme. Verter por cima do bacalhau.",
+      "durationMinutes": 6,
+      "ingredientRefs": [
+        "leite",
+        "farinha-de-trigo",
+        "sal",
+        "pimenta-preta",
+        "alho-em-po"
+      ]
+    },
+    {
+      "title": "Gratinar",
+      "text": "Queijo ralado por cima de tudo, ao forno até dourar. Na air fryer: 180 °C, cerca de 8 minutos.",
+      "durationMinutes": 15,
+      "temperatureC": 200,
+      "passive": true,
+      "ingredientRefs": [
+        "queijo-ralado"
+      ]
+    }
+  ],
+  "nutrition": {
+    "method": "estimado",
+    "calories": 445,
+    "proteinGrams": 36,
+    "carbsGrams": 51,
+    "fatGrams": 10,
+    "saturatedFatGrams": 3,
+    "fibreGrams": 6,
+    "saltGrams": 1.8
+  },
+  "source": {
+    "kind": "video",
+    "title": "Bacalhau cremoso gratinado",
+    "author": "Ana Cláudia Fernandes (@nutr.ana)",
+    "url": "https://www.instagram.com/reel/DgLY1FIAw6z/"
+  },
+  "notes": "Na fonte, o bacalhau é um produto de marca em publicidade (cubos ultracongelados, já demolhados e sem espinhas); qualquer bacalhau congelado demolhado em cubos serve. A fonte não diz para quantas pessoas é — as 3 doses são estimativa.",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -182,6 +182,11 @@
       "aisle": "mercearia"
     },
     {
+      "id": "bacalhau-demolhado-congelado",
+      "name": "Bacalhau demolhado congelado",
+      "aisle": "congelados"
+    },
+    {
       "id": "bacalhau-salgado",
       "name": "Bacalhau salgado",
       "aisle": "peixaria"
