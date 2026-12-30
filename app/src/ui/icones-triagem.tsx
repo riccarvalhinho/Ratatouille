@@ -1,5 +1,5 @@
 /**
- * Ícones do painel "Apetece-me algo" — 54 desenhos para as 61 posições dos nove critérios.
+ * Ícones do painel "Apetece-me algo" — 55 desenhos para as 62 posições dos nove critérios.
  *
  * Vêm do Claude Design, a partir do handover em `docs/design/icones-triagem.md`. **A geometria não
  * se edita aqui**: a folha de desenho é `docs/design/icones-triagem.dc.html` e é de lá que se
@@ -170,6 +170,15 @@ export const IconSobras: IconeTriagem = (props) => (
     <path d="M5 12v8h14v-8" />
     <path d="M21 12h-9L2.5 6" />
     <path d="M12 12V6.6" />
+  </svg>
+);
+
+export const IconMealPrep: IconeTriagem = (props) => (
+  <svg {...base} {...props}>
+    <path d="M3 4h18" />
+    <path d="M5 4v6h14V4" />
+    <path d="M3 14h18" />
+    <path d="M5 14v6h14v-6" />
   </svg>
 );
 
@@ -553,6 +562,7 @@ export const icones = {
   "conforto": IconConforto,
   "festa": IconFesta,
   "sobras": IconSobras,
+  "meal-prep": IconMealPrep,
   "tipo-refeicao": IconTipoRefeicao,
   "sopa": IconSopa,
   "salada": IconSalada,
