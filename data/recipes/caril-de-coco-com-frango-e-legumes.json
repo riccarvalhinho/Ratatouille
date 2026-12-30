@@ -1,0 +1,213 @@
+{
+  "id": "caril-de-coco-com-frango-e-legumes",
+  "name": "Caril de coco com frango e legumes",
+  "description": "Frango em leite de coco com pasta de caril verde e curcuma, abóbora, brócolos e couve-flor, sobre couve-flor ralada em vez de arroz.",
+  "narrative": "Fica a meio caminho entre o caril verde tailandês e o caril amarelo: a base é pasta de caril verde, mas a curcuma, os coentros em pó e o gengibre puxam-no para o dourado. O frango aloura primeiro e sai do tacho, para não cozer duas vezes. Os legumes entram todos juntos, por isso a abóbora tem de ir em cubos pequenos, senão ainda está dura quando os brócolos já se desfazem. No lugar do arroz vai couve-flor ralada em cru, que coze no micro-ondas quando se aquece a caixa. Quem preferir arroz troca sem mexer em mais nada. Dura quatro dias no frigorífico.",
+  "image": "media/recipes/caril-de-coco-com-frango-e-legumes.jpg",
+  "imageCredit": {
+    "author": "Tasty (Mercedes Sandoval)",
+    "license": "Todos os direitos reservados",
+    "sourceUrl": "https://tasty.co/recipe/whole30-coconut-curry-meal-prep"
+  },
+  "servings": 4,
+  "labels": [
+    "prato-principal",
+    "aves",
+    "legumes",
+    "asiatica",
+    "meal-prep",
+    "dia-a-dia",
+    "sem-gluten",
+    "sem-lactose"
+  ],
+  "methods": [
+    "tacho"
+  ],
+  "weight": "equilibrado",
+  "timing": {
+    "prepMinutes": 20,
+    "cookMinutes": 30
+  },
+  "equipment": [
+    "placa",
+    "tacho",
+    "ralador",
+    "micro-ondas"
+  ],
+  "ingredients": [
+    {
+      "ref": "peito-de-frango",
+      "quantity": 2,
+      "unit": "un",
+      "note": "em cubos"
+    },
+    {
+      "ref": "azeite",
+      "quantity": 1,
+      "unit": "csopa"
+    },
+    {
+      "ref": "caldo-de-galinha",
+      "quantity": 80,
+      "unit": "ml"
+    },
+    {
+      "ref": "cebola",
+      "quantity": 0.5,
+      "unit": "un",
+      "note": "picada"
+    },
+    {
+      "ref": "dente-de-alho",
+      "quantity": 2,
+      "unit": "un",
+      "note": "picados"
+    },
+    {
+      "ref": "pasta-de-caril-verde",
+      "quantity": 3,
+      "unit": "csopa"
+    },
+    {
+      "ref": "leite-de-coco",
+      "quantity": 800,
+      "unit": "ml",
+      "note": "2 latas"
+    },
+    {
+      "ref": "curcuma",
+      "quantity": 2,
+      "unit": "ccha"
+    },
+    {
+      "ref": "tempero-chili",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "coentros-em-po",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "gengibre-em-po",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "abobora",
+      "quantity": 420,
+      "unit": "g",
+      "note": "manteiga, em cubos pequenos"
+    },
+    {
+      "ref": "pimento-vermelho",
+      "quantity": 1,
+      "unit": "un",
+      "note": "às tiras"
+    },
+    {
+      "ref": "brocolos",
+      "quantity": 180,
+      "unit": "g",
+      "note": "em raminhos"
+    },
+    {
+      "ref": "couve-flor",
+      "quantity": 650,
+      "unit": "g",
+      "note": "200 g em raminhos, o resto ralado em cru"
+    },
+    {
+      "ref": "coentros",
+      "unit": "qb",
+      "note": "picados, para servir"
+    },
+    {
+      "ref": "sal",
+      "unit": "qb"
+    },
+    {
+      "ref": "pimenta-preta",
+      "unit": "qb"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Alourar o frango",
+      "text": "Azeite em lume médio num tacho largo. Sal e pimenta nos cubos, a mexer até ganharem cor e não haver rosa no centro. Retirar e reservar.",
+      "durationMinutes": 8,
+      "ingredientRefs": [
+        "azeite",
+        "peito-de-frango",
+        "sal",
+        "pimenta-preta"
+      ]
+    },
+    {
+      "title": "Amolecer a cebola no caldo",
+      "text": "No mesmo tacho, caldo, cebola e alho, a raspar o fundo, até a cebola ficar translúcida.",
+      "durationMinutes": 4,
+      "ingredientRefs": [
+        "caldo-de-galinha",
+        "cebola",
+        "dente-de-alho"
+      ]
+    },
+    {
+      "title": "Fazer a base do caril",
+      "text": "Pasta de caril desfeita na cebola. Depois o leite de coco, a curcuma, o tempero para chili, os coentros em pó, o gengibre, sal e pimenta, até a cor ficar uniforme.",
+      "durationMinutes": 4,
+      "ingredientRefs": [
+        "pasta-de-caril-verde",
+        "leite-de-coco",
+        "curcuma",
+        "tempero-chili",
+        "coentros-em-po",
+        "gengibre-em-po",
+        "sal",
+        "pimenta-preta"
+      ]
+    },
+    {
+      "title": "Cozer os legumes no caril",
+      "text": "Frango de volta, com a abóbora, o pimento, os brócolos e os raminhos de couve-flor. Levantar fervura, tapar e baixar o lume. Pronto quando a faca entrar na abóbora sem esforço.",
+      "durationMinutes": 14,
+      "ingredientRefs": [
+        "peito-de-frango",
+        "abobora",
+        "pimento-vermelho",
+        "brocolos",
+        "couve-flor"
+      ]
+    },
+    {
+      "title": "Montar sobre a couve-flor ralada",
+      "text": "Couve-flor crua no fundo de quatro caixas e o caril, já arrefecido, por cima. Dura 4 dias no frigorífico. Aquecer no micro-ondas e juntar os coentros frescos à mesa.",
+      "durationMinutes": 8,
+      "ingredientRefs": [
+        "couve-flor",
+        "coentros"
+      ]
+    }
+  ],
+  "nutrition": {
+    "method": "estimado",
+    "calories": 610,
+    "proteinGrams": 30,
+    "carbsGrams": 27,
+    "fatGrams": 44,
+    "saturatedFatGrams": 34,
+    "fibreGrams": 8,
+    "saltGrams": 2
+  },
+  "source": {
+    "kind": "web",
+    "title": "Whole30 Coconut Curry Meal Prep",
+    "author": "Tasty (Mercedes Sandoval)",
+    "url": "https://tasty.co/recipe/whole30-coconut-curry-meal-prep"
+  },
+  "notes": "Chegou pelo vídeo do YouTube https://www.youtube.com/watch?v=21rIJEZMM0Q, que aponta para esta página. A fonte escreve \"13 ½ oz coconut milk, 2 cans\", lido aqui como duas latas de 400 ml; com uma só fica mais leve e mais espesso, e aproxima-se mais das 549 kcal que ela anuncia.",
+  "createdAt": "2026-12-30",
+  "updatedAt": "2026-12-30"
+}

@@ -1,0 +1,212 @@
+{
+  "id": "chili-de-lentilhas",
+  "name": "Chili de lentilhas",
+  "description": "Lentilhas, grão e dois feijões em tomate, com milho e especiarias, num tacho só. Seis doses que vão ao congelador.",
+  "narrative": "Um refogado, e depois o tacho trabalha quase sozinho. As lentilhas cozem primeiro no caldo, sem o tomate: a acidez atrasa-as, e juntas desde o início ainda estariam duras quando o resto já estivesse pronto. O feijão, o grão e o milho vêm cozidos e só entram na segunda metade, para não se desfazerem. Não leva carne e não lhe faz falta, porque entre lentilhas, grão e dois feijões tem mais de vinte gramas de proteína por dose. O açúcar não é para adoçar, é para cortar a acidez do tomate. É a receita desta leva pensada para o congelador: aguenta até seis meses, descongela no frigorífico e aquece-se.",
+  "image": "media/recipes/chili-de-lentilhas.jpg",
+  "imageCredit": {
+    "author": "Tasty (Chris Salicrup e Claire Nolan)",
+    "license": "Todos os direitos reservados",
+    "sourceUrl": "https://tasty.co/recipe/freezer-prep-protein-packed-chili"
+  },
+  "servings": 6,
+  "labels": [
+    "prato-principal",
+    "leguminosas",
+    "mexicana",
+    "meal-prep",
+    "conforto",
+    "vegetariano",
+    "sem-gluten",
+    "vegan",
+    "sem-lactose"
+  ],
+  "methods": [
+    "tacho"
+  ],
+  "weight": "equilibrado",
+  "timing": {
+    "prepMinutes": 15,
+    "cookMinutes": 55
+  },
+  "equipment": [
+    "placa",
+    "tacho"
+  ],
+  "ingredients": [
+    {
+      "ref": "lentilha-castanha",
+      "quantity": 145,
+      "unit": "g",
+      "note": "em cru, passada por água"
+    },
+    {
+      "ref": "feijao-preto-cozido",
+      "quantity": 250,
+      "unit": "g",
+      "note": "escorrido e passado por água"
+    },
+    {
+      "ref": "feijao-encarnado-cozido",
+      "quantity": 250,
+      "unit": "g",
+      "note": "escorrido e passado por água"
+    },
+    {
+      "ref": "grao-de-bico-cozido",
+      "quantity": 250,
+      "unit": "g",
+      "note": "escorrido e passado por água"
+    },
+    {
+      "ref": "milho-doce-em-conserva",
+      "quantity": 285,
+      "unit": "g",
+      "note": "escorrido"
+    },
+    {
+      "ref": "tomate-pelado",
+      "quantity": 800,
+      "unit": "g",
+      "note": "em cubos"
+    },
+    {
+      "ref": "tomate-concentrado",
+      "quantity": 60,
+      "unit": "g"
+    },
+    {
+      "ref": "cebola",
+      "quantity": 1,
+      "unit": "un",
+      "note": "picada"
+    },
+    {
+      "ref": "dente-de-alho",
+      "quantity": 4,
+      "unit": "un",
+      "note": "picados"
+    },
+    {
+      "ref": "azeite",
+      "quantity": 1,
+      "unit": "csopa"
+    },
+    {
+      "ref": "caldo-de-legumes",
+      "quantity": 950,
+      "unit": "ml"
+    },
+    {
+      "ref": "tempero-chili",
+      "quantity": 3,
+      "unit": "csopa"
+    },
+    {
+      "ref": "cominhos",
+      "quantity": 2,
+      "unit": "csopa"
+    },
+    {
+      "ref": "colorau",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "coentros-em-po",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "malagueta-em-po",
+      "quantity": 0.25,
+      "unit": "ccha"
+    },
+    {
+      "ref": "acucar",
+      "quantity": 2,
+      "unit": "csopa"
+    },
+    {
+      "ref": "sal",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "cebolinho",
+      "unit": "qb",
+      "note": "picado, para servir",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "title": "Refogar com as especiarias",
+      "text": "Azeite em lume médio-alto num tacho grande. Cebola até ficar translúcida, depois o alho e todas as especiarias, um minuto a mexer. Queimadas, amargam.",
+      "durationMinutes": 8,
+      "ingredientRefs": [
+        "azeite",
+        "cebola",
+        "dente-de-alho",
+        "tempero-chili",
+        "cominhos",
+        "colorau",
+        "coentros-em-po",
+        "malagueta-em-po"
+      ]
+    },
+    {
+      "title": "Cozer as lentilhas no caldo",
+      "text": "Levantar fervura, tapar e baixar o lume, até estarem quase macias mas ainda inteiras.",
+      "durationMinutes": 20,
+      "passive": true,
+      "ingredientRefs": [
+        "lentilha-castanha",
+        "caldo-de-legumes"
+      ]
+    },
+    {
+      "title": "Juntar o tomate e os feijões",
+      "text": "Tomate, concentrado, feijões, grão, milho, açúcar e sal. Lume brando, meio destapado, a mexer de vez em quando para não pegar. Pronto quando as lentilhas se esmagarem entre os dedos; se secar antes, um pouco de água.",
+      "durationMinutes": 27,
+      "ingredientRefs": [
+        "tomate-pelado",
+        "tomate-concentrado",
+        "feijao-preto-cozido",
+        "feijao-encarnado-cozido",
+        "grao-de-bico-cozido",
+        "milho-doce-em-conserva",
+        "acucar",
+        "sal",
+        "lentilha-castanha"
+      ]
+    },
+    {
+      "title": "Servir ou congelar",
+      "text": "Cebolinho só na tigela. O resto congela-se já frio, em caixas bem fechadas, até 6 meses. Descongelar no frigorífico.",
+      "durationMinutes": 5,
+      "ingredientRefs": [
+        "cebolinho"
+      ]
+    }
+  ],
+  "nutrition": {
+    "method": "estimado",
+    "calories": 440,
+    "proteinGrams": 23,
+    "carbsGrams": 78,
+    "fatGrams": 6,
+    "saturatedFatGrams": 1,
+    "fibreGrams": 20,
+    "saltGrams": 2.4
+  },
+  "source": {
+    "kind": "web",
+    "title": "Freezer-Prep Protein Packed Chili",
+    "author": "Tasty (Chris Salicrup e Claire Nolan)",
+    "url": "https://tasty.co/recipe/freezer-prep-protein-packed-chili"
+  },
+  "notes": "Veio da página do Tasty, que a faz em panela de cozedura lenta (4 horas no máximo); adaptada a tacho cá em casa, por testar. A fonte leva mel e serve com natas azedas e cheddar: trocou-se o mel por açúcar e tirou-se o resto, para ser vegan. A fotografia ainda mostra as natas e o queijo.",
+  "createdAt": "2026-12-30",
+  "updatedAt": "2026-12-30"
+}

@@ -1,0 +1,156 @@
+{
+  "id": "arroz-frito-com-frango",
+  "name": "Arroz frito com frango",
+  "description": "Arroz da véspera salteado com frango assado já pronto, ovo, ervilhas e cenoura. Quinze minutos e uma frigideira.",
+  "narrative": "O truque é não cozinhar quase nada. O frango compra-se assado, os legumes vêm congelados e o arroz é da véspera: frio e seco, solta-se e ganha cor, enquanto o acabado de fazer empapa. Para o ter, cozem-se 200 g de arroz integral no dia anterior e guardam-se no frigorífico, destapados até arrefecerem. No dia, o lume está quase forte e a frigideira trabalha por etapas: primeiro frango e arroz, depois abre-se um buraco ao meio para o ovo, e só no fim entram os congelados, que descongelam no calor do arroz e não precisam de mais do que um minuto. O óleo de sésamo é opcional e faz diferença: vai fora do lume, porque queimado amarga.",
+  "image": "media/recipes/arroz-frito-com-frango.jpg",
+  "imageCredit": {
+    "author": "Fit Men Cook (Kevin Curry)",
+    "license": "Todos os direitos reservados",
+    "sourceUrl": "https://fitmencook.com/chicken-fried-rice/"
+  },
+  "servings": 4,
+  "labels": [
+    "prato-principal",
+    "aves",
+    "massa-e-arroz",
+    "asiatica",
+    "meal-prep",
+    "dia-a-dia",
+    "sobras",
+    "sem-lactose"
+  ],
+  "methods": [
+    "frigideira"
+  ],
+  "weight": "equilibrado",
+  "timing": {
+    "prepMinutes": 10,
+    "cookMinutes": 8,
+    "prepAhead": {
+      "minutes": 720,
+      "description": "Cozer o arroz de véspera e guardar no frigorífico"
+    }
+  },
+  "equipment": [
+    "placa",
+    "frigideira"
+  ],
+  "ingredients": [
+    {
+      "ref": "frango-assado",
+      "quantity": 1,
+      "unit": "un",
+      "note": "cerca de 450 g de carne limpa"
+    },
+    {
+      "ref": "arroz-integral",
+      "quantity": 200,
+      "unit": "g",
+      "note": "em cru; cozido de véspera e frio"
+    },
+    {
+      "ref": "ovo",
+      "quantity": 2,
+      "unit": "un"
+    },
+    {
+      "ref": "ervilhas-e-cenoura-congeladas",
+      "quantity": 140,
+      "unit": "g"
+    },
+    {
+      "ref": "molho-de-soja",
+      "quantity": 3,
+      "unit": "csopa",
+      "note": "com pouco sal"
+    },
+    {
+      "ref": "azeite",
+      "quantity": 1,
+      "unit": "csopa"
+    },
+    {
+      "ref": "oleo-de-sesamo",
+      "quantity": 2,
+      "unit": "ccha",
+      "optional": true
+    },
+    {
+      "ref": "cebolinho",
+      "unit": "qb",
+      "note": "picado"
+    },
+    {
+      "ref": "sementes-de-sesamo",
+      "unit": "qb",
+      "note": "tostadas"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Desfiar o frango",
+      "text": "Tirar a pele e os ossos e cortar a carne em pedaços de 1 a 2 cm.",
+      "durationMinutes": 8,
+      "ingredientRefs": [
+        "frango-assado"
+      ]
+    },
+    {
+      "title": "Saltear com o arroz frio",
+      "text": "Azeite em lume médio-alto. Frango e arroz a mexer sempre, a desfazer os torrões, até o frango ganhar um pouco de cor.",
+      "durationMinutes": 3,
+      "ingredientRefs": [
+        "azeite",
+        "frango-assado",
+        "arroz-integral"
+      ]
+    },
+    {
+      "title": "Abrir espaço para os ovos",
+      "text": "Um buraco ao meio da frigideira, ovos batidos lá dentro. Um segundo a borbulhar e logo a partir com a espátula e a envolver, sem deixar pedaços grandes.",
+      "durationMinutes": 2,
+      "ingredientRefs": [
+        "ovo"
+      ]
+    },
+    {
+      "title": "Juntar os congelados e a soja",
+      "text": "Diretos do congelador, a mexer só até descongelarem. Mais do que isso e as ervilhas ficam moles.",
+      "durationMinutes": 2,
+      "ingredientRefs": [
+        "ervilhas-e-cenoura-congeladas",
+        "molho-de-soja"
+      ]
+    },
+    {
+      "title": "Acabar fora do lume",
+      "text": "Óleo de sésamo, cebolinho e sementes por cima. Para a semana, dividir por quatro caixas e fechar já frio.",
+      "durationMinutes": 3,
+      "ingredientRefs": [
+        "oleo-de-sesamo",
+        "cebolinho",
+        "sementes-de-sesamo"
+      ]
+    }
+  ],
+  "nutrition": {
+    "method": "estimado",
+    "calories": 430,
+    "proteinGrams": 38,
+    "carbsGrams": 43,
+    "fatGrams": 12,
+    "saturatedFatGrams": 3,
+    "fibreGrams": 4,
+    "saltGrams": 2
+  },
+  "source": {
+    "kind": "web",
+    "title": "5-Ingredient Rotisserie Chicken Fried Rice",
+    "author": "Fit Men Cook (Kevin Curry)",
+    "url": "https://fitmencook.com/chicken-fried-rice/"
+  },
+  "notes": "Chegou pelo vídeo \"The Ultimate Minimalist Meal Prep\" do Matt D'Avella (https://www.youtube.com/watch?v=0nK1trRuq7c), que aponta para esta página. A fonte usa arroz integral instantâneo; no vídeo o autor recomenda arroz da véspera, e foi essa a versão escolhida. A fonte não diz quantos dias dura.",
+  "createdAt": "2026-12-30",
+  "updatedAt": "2026-12-30"
+}

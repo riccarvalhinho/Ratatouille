@@ -281,3 +281,17 @@ Ao mesmo tempo entrou o **coração na barra do catálogo** — ligado, só as f
 Fica fora deste painel de propósito, e a razão é a mesma que separa o favorito do histórico na
 conversa 2: **um favorito é um juízo que não caduca, não uma apetência de hoje.** O painel pergunta
 "o que te apetece agora"; o coração responde "aquelas de que já gostas". Está registado na spec 001.
+
+---
+
+## Adenda — 2026-12-30: Meal prep
+
+Entrou uma quinta opção na **Ocasião**: `meal-prep`. Foi pedida ao importar as receitas que estavam
+marcadas assim no Notion, para se poder assinalar e filtrar o que se cozinha de uma vez para a semana.
+
+**Fica na Ocasião e não num critério próprio**, porque um critério com uma só opção é a pergunta de
+sim ou não que a regra dos 4 a 8 exclui. Com cinco, a Ocasião continua dentro da regra.
+
+**Não é o mesmo que *Sobras*.** *Sobras* parte do que já há no frigorífico; *Meal prep* é cozinhar de
+propósito para vários dias. Leva a label a receita que se divide em doses e se guarda, e a duração no
+frigorífico ou no congelador diz-se no último passo.

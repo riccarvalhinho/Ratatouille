@@ -154,6 +154,11 @@
       "aisle": "mercearia"
     },
     {
+      "id": "arroz-integral",
+      "name": "Arroz integral",
+      "aisle": "mercearia"
+    },
+    {
       "id": "arroz-jasmim",
       "name": "Arroz jasmim",
       "aisle": "mercearia"
@@ -294,6 +299,12 @@
       "aisle": "bebidas"
     },
     {
+      "id": "caldo-de-carne",
+      "name": "Caldo de carne",
+      "aisle": "mercearia",
+      "staple": true
+    },
+    {
       "id": "caldo-de-galinha",
       "name": "Caldo de galinha",
       "aisle": "mercearia",
@@ -364,6 +375,12 @@
       "unitGramsPerUnit": 120
     },
     {
+      "id": "cebola-em-po",
+      "name": "Cebola em pó",
+      "aisle": "mercearia",
+      "staple": true
+    },
+    {
       "id": "cebola-roxa",
       "name": "Cebola roxa",
       "plural": "Cebolas roxas",
@@ -429,6 +446,12 @@
       "aisle": "frutas-e-legumes"
     },
     {
+      "id": "coentros-em-po",
+      "name": "Coentros em pó",
+      "aisle": "mercearia",
+      "staple": true
+    },
+    {
       "id": "cogumelos",
       "name": "Cogumelos",
       "aisle": "frutas-e-legumes"
@@ -480,6 +503,13 @@
       "id": "couve-branca",
       "name": "Couve branca",
       "aisle": "frutas-e-legumes"
+    },
+    {
+      "id": "couve-flor",
+      "name": "Couve-flor",
+      "plural": "Couves-flor",
+      "aisle": "frutas-e-legumes",
+      "unitGramsPerUnit": 800
     },
     {
       "id": "couve-galega",
@@ -550,6 +580,11 @@
       "aisle": "congelados"
     },
     {
+      "id": "ervilhas-e-cenoura-congeladas",
+      "name": "Ervilhas e cenoura congeladas",
+      "aisle": "congelados"
+    },
+    {
       "id": "espargos",
       "name": "Espargos",
       "aisle": "frutas-e-legumes"
@@ -563,6 +598,12 @@
       "id": "espinafres",
       "name": "Espinafres",
       "aisle": "frutas-e-legumes"
+    },
+    {
+      "id": "estragao-seco",
+      "name": "Estragão seco",
+      "aisle": "mercearia",
+      "staple": true
     },
     {
       "id": "farinha-de-arroz",
@@ -641,6 +682,13 @@
       "staple": true
     },
     {
+      "id": "frango-assado",
+      "name": "Frango assado pronto",
+      "plural": "Frangos assados prontos",
+      "aisle": "talho",
+      "unitGramsPerUnit": 900
+    },
+    {
       "id": "frango-inteiro",
       "name": "Frango inteiro",
       "aisle": "talho",
@@ -678,6 +726,12 @@
       "id": "gengibre",
       "name": "Gengibre",
       "aisle": "frutas-e-legumes"
+    },
+    {
+      "id": "gengibre-em-po",
+      "name": "Gengibre em pó",
+      "aisle": "mercearia",
+      "staple": true
     },
     {
       "id": "gnocchi",
@@ -824,6 +878,12 @@
       "unitGramsPerUnit": 5
     },
     {
+      "id": "malagueta-em-po",
+      "name": "Malagueta em pó",
+      "aisle": "mercearia",
+      "staple": true
+    },
+    {
       "id": "manjericao",
       "name": "Manjericão",
       "aisle": "frutas-e-legumes"
@@ -884,6 +944,11 @@
       "unitGramsPerUnit": 20
     },
     {
+      "id": "milho-doce-em-conserva",
+      "name": "Milho doce em conserva",
+      "aisle": "mercearia"
+    },
+    {
       "id": "mirim",
       "name": "Mirim",
       "aisle": "mercearia"
@@ -898,6 +963,11 @@
       "name": "Molho de soja",
       "aisle": "mercearia",
       "density": 1.1
+    },
+    {
+      "id": "molho-salsa-mexicano",
+      "name": "Molho salsa mexicano",
+      "aisle": "mercearia"
     },
     {
       "id": "molho-worcestershire",
@@ -1268,6 +1338,18 @@
       "id": "tamboril",
       "name": "Tamboril",
       "aisle": "peixaria"
+    },
+    {
+      "id": "tempero-chili",
+      "name": "Tempero para chili (mistura)",
+      "aisle": "mercearia",
+      "staple": true
+    },
+    {
+      "id": "tempero-para-tacos",
+      "name": "Tempero para tacos (mistura)",
+      "aisle": "mercearia",
+      "staple": true
     },
     {
       "id": "tofu",

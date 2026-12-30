@@ -483,3 +483,16 @@ O que se apertou foi o ar à volta e **não o alvo**: o ícone do critério fica
 especificação, e o mosaico passa de 280×168 para uns 346×152 — mais área de toque do que antes. A
 grelha das opções não mexeu: continua a quatro colunas, e os oito do Autor fecham duas linhas
 certas.
+
+---
+
+## 13. Adenda: o `meal-prep`
+
+**2026-12-30.** A Ocasião ganhou uma quinta opção, **Meal prep**, e com ela uma peça desenhada a par
+do código, como as da secção 12 e com a mesma ressalva.
+
+| id | Nome | O ícone comunica |
+|---|---|---|
+| `meal-prep` | Meal prep | **Duas caixas fechadas, empilhadas.** O `sobras` é uma caixa a fechar; esta são várias, já prontas |
+
+Está só no `app/src/ui/icones-triagem.tsx`: falta acrescentá-la ao `.dc.html` na próxima ronda.

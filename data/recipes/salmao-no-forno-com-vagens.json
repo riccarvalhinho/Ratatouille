@@ -1,0 +1,206 @@
+{
+  "id": "salmao-no-forno-com-vagens",
+  "name": "Salmão no forno com vagens",
+  "description": "Lombos de salmão em dois temperos, soja com balsâmico e especiarias secas, assados no mesmo tabuleiro com feijão-verde, espargos, cenoura e courgette.",
+  "narrative": "Dois lombos marinam em soja, balsâmico, azeite e alho; os outros dois levam só uma mistura seca de colorau, alho e cebola em pó. São dois sabores com o mesmo trabalho, para não comer o mesmo quatro dias seguidos. Vai tudo ao forno muito quente e por pouco tempo: a regra da fonte é onze minutos por cada dois centímetros e meio de altura do peixe. A cenoura é o legume mais duro do tabuleiro e tem de ir em rodelas finas, ou fica crua quando o salmão está pronto. Meia hora de marinada chega e duas horas é o máximo, porque a soja e o vinagre começam a cozer o peixe. Dura três dias no frigorífico. Ao reaquecer, pouco tempo e potência média, senão seca.",
+  "image": "media/recipes/salmao-no-forno-com-vagens.jpg",
+  "imageCredit": {
+    "author": "Tasty (Nathan Ng)",
+    "license": "Todos os direitos reservados",
+    "sourceUrl": "https://tasty.co/recipe/salmon-meal-prep-two-ways"
+  },
+  "servings": 4,
+  "labels": [
+    "prato-principal",
+    "peixe",
+    "legumes",
+    "meal-prep",
+    "dia-a-dia",
+    "sem-lactose"
+  ],
+  "methods": [
+    "forno"
+  ],
+  "weight": "equilibrado",
+  "timing": {
+    "prepMinutes": 20,
+    "cookMinutes": 12,
+    "prepAhead": {
+      "minutes": 30,
+      "description": "Marinar dois dos lombos no frigorífico, entre 30 minutos e 2 horas"
+    }
+  },
+  "equipment": [
+    "forno",
+    "pirex",
+    "tabuleiro-de-forno",
+    "papel-vegetal"
+  ],
+  "ingredients": [
+    {
+      "ref": "lombo-de-salmao",
+      "quantity": 680,
+      "unit": "g",
+      "note": "4 lombos"
+    },
+    {
+      "ref": "molho-de-soja",
+      "quantity": 120,
+      "unit": "ml"
+    },
+    {
+      "ref": "vinagre-balsamico",
+      "quantity": 120,
+      "unit": "ml"
+    },
+    {
+      "ref": "azeite",
+      "quantity": 75,
+      "unit": "ml",
+      "note": "60 ml na marinada, o resto nos legumes"
+    },
+    {
+      "ref": "dente-de-alho",
+      "quantity": 2,
+      "unit": "un",
+      "note": "picados"
+    },
+    {
+      "ref": "colorau",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "alho-em-po",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "cebola-em-po",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "feijao-verde",
+      "quantity": 140,
+      "unit": "g",
+      "note": "sem pontas"
+    },
+    {
+      "ref": "espargos",
+      "quantity": 140,
+      "unit": "g",
+      "note": "sem a base, em pedaços"
+    },
+    {
+      "ref": "cenoura",
+      "quantity": 1,
+      "unit": "un",
+      "note": "grande, em rodelas finas"
+    },
+    {
+      "ref": "courgette",
+      "quantity": 1,
+      "unit": "un",
+      "note": "em cubos"
+    },
+    {
+      "ref": "sal",
+      "quantity": 1,
+      "unit": "ccha",
+      "note": "mais um pouco para os legumes"
+    },
+    {
+      "ref": "pimenta-preta",
+      "quantity": 0.5,
+      "unit": "ccha"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Marinar dois dos lombos",
+      "text": "Soja, balsâmico, 60 ml de azeite e o alho batidos num pirex. Dois lombos lá dentro, virados para cobrir todos os lados, e frigorífico. Nunca mais de 2 horas.",
+      "durationMinutes": 30,
+      "passive": true,
+      "ingredientRefs": [
+        "lombo-de-salmao",
+        "molho-de-soja",
+        "vinagre-balsamico",
+        "azeite",
+        "dente-de-alho"
+      ]
+    },
+    {
+      "title": "Temperar os outros dois a seco",
+      "text": "Forno a aquecer. Colorau, alho em pó, cebola em pó, uma colher de chá de sal e a pimenta, misturados e esfregados no peixe até o cobrir.",
+      "durationMinutes": 5,
+      "temperatureC": 230,
+      "ingredientRefs": [
+        "lombo-de-salmao",
+        "colorau",
+        "alho-em-po",
+        "cebola-em-po",
+        "sal",
+        "pimenta-preta"
+      ]
+    },
+    {
+      "title": "Encher o tabuleiro",
+      "text": "Papel vegetal, salmão com a pele para baixo e os legumes numa só camada, sem se sobreporem. Azeite e sal nos legumes. A marinada que sobrou deita-se fora.",
+      "durationMinutes": 5,
+      "ingredientRefs": [
+        "lombo-de-salmao",
+        "feijao-verde",
+        "espargos",
+        "cenoura",
+        "courgette",
+        "azeite",
+        "sal"
+      ]
+    },
+    {
+      "title": "Assar tudo junto",
+      "text": "Pronto quando o salmão se separar em lascas com um garfo. Um lombo com mais de 2,5 cm de altura precisa de mais uns minutos.",
+      "durationMinutes": 11,
+      "temperatureC": 230,
+      "ingredientRefs": [
+        "lombo-de-salmao",
+        "feijao-verde",
+        "espargos",
+        "cenoura",
+        "courgette"
+      ]
+    },
+    {
+      "title": "Dividir pelas caixas",
+      "text": "Um lombo em cada uma das quatro, com os legumes combinados a gosto. Fechar já frio; dura 3 dias no frigorífico.",
+      "durationMinutes": 5,
+      "ingredientRefs": [
+        "lombo-de-salmao",
+        "feijao-verde",
+        "espargos",
+        "cenoura",
+        "courgette"
+      ]
+    }
+  ],
+  "nutrition": {
+    "method": "estimado",
+    "calories": 490,
+    "proteinGrams": 37,
+    "carbsGrams": 12,
+    "fatGrams": 32,
+    "saturatedFatGrams": 6,
+    "fibreGrams": 3,
+    "saltGrams": 2.8
+  },
+  "source": {
+    "kind": "web",
+    "title": "Salmon Meal Prep Two Ways",
+    "author": "Tasty (Nathan Ng)",
+    "url": "https://tasty.co/recipe/salmon-meal-prep-two-ways"
+  },
+  "notes": "Chegou pelo vídeo \"6 Easy Meal Prep Ideas\" da Goodful (https://www.youtube.com/watch?v=bs7ZTz0Xw0w); as quantidades vieram da página da receita no Tasty. A fonte usa abóbora amarela de verão, trocada aqui por courgette.",
+  "createdAt": "2026-12-30",
+  "updatedAt": "2026-12-30"
+}

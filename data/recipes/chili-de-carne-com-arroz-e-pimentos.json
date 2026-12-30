@@ -1,0 +1,221 @@
+{
+  "id": "chili-de-carne-com-arroz-e-pimentos",
+  "name": "Chili de carne com arroz e pimentos",
+  "description": "Carne picada magra em tomate com cominhos e canela, com feijão, pimentos salteados e arroz ao lado.",
+  "narrative": "É um chili montado em separado e não num tacho só: a carne coze no molho, e o feijão, o arroz e os pimentos vão ao lado na caixa. As especiarias tostam com a carne antes de entrar o tomate, e a canela é o que o distingue, por isso não se salta. Vinte minutos tapado para amaciar, dez destapado para engrossar, e descansa enquanto se faz o resto. O arroz são 50 g em cru por pessoa, e não os 60 a 70 de um prato sem mais nada, porque o feijão já conta como acompanhamento. Dura quatro dias no frigorífico.",
+  "image": "media/recipes/chili-de-carne-com-arroz-e-pimentos.jpg",
+  "imageCredit": {
+    "author": "Warren Nash",
+    "license": "Todos os direitos reservados",
+    "sourceUrl": "https://www.warrennash.co.uk/recipes/chillibeefmealpreprecipe"
+  },
+  "servings": 4,
+  "labels": [
+    "prato-principal",
+    "carne",
+    "leguminosas",
+    "mexicana",
+    "meal-prep",
+    "dia-a-dia",
+    "sem-lactose"
+  ],
+  "methods": [
+    "tacho",
+    "frigideira"
+  ],
+  "weight": "equilibrado",
+  "timing": {
+    "prepMinutes": 15,
+    "cookMinutes": 40
+  },
+  "equipment": [
+    "placa",
+    "tacho",
+    "frigideira"
+  ],
+  "ingredients": [
+    {
+      "ref": "carne-picada-de-vaca",
+      "quantity": 400,
+      "unit": "g",
+      "note": "magra"
+    },
+    {
+      "ref": "cebola",
+      "quantity": 1,
+      "unit": "un",
+      "note": "picada fina"
+    },
+    {
+      "ref": "dente-de-alho",
+      "quantity": 2,
+      "unit": "un",
+      "note": "picados"
+    },
+    {
+      "ref": "azeite",
+      "quantity": 2,
+      "unit": "csopa"
+    },
+    {
+      "ref": "canela-em-po",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "cominhos",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "malagueta-em-po",
+      "quantity": 1,
+      "unit": "ccha"
+    },
+    {
+      "ref": "tomate-pelado",
+      "quantity": 400,
+      "unit": "g",
+      "note": "em pedaços"
+    },
+    {
+      "ref": "tomate-concentrado",
+      "quantity": 2,
+      "unit": "csopa"
+    },
+    {
+      "ref": "oregaos",
+      "quantity": 1,
+      "unit": "csopa"
+    },
+    {
+      "ref": "caldo-de-carne",
+      "quantity": 1,
+      "unit": "un",
+      "note": "cubo"
+    },
+    {
+      "ref": "feijao-encarnado-cozido",
+      "quantity": 300,
+      "unit": "g",
+      "note": "ou mistura de feijões, com o peso da lata"
+    },
+    {
+      "ref": "arroz-agulha",
+      "quantity": 200,
+      "unit": "g"
+    },
+    {
+      "ref": "pimento-vermelho",
+      "quantity": 2,
+      "unit": "un",
+      "note": "às tiras; podem ser de várias cores"
+    },
+    {
+      "ref": "coentros",
+      "unit": "qb",
+      "note": "picados"
+    },
+    {
+      "ref": "agua",
+      "unit": "qb"
+    },
+    {
+      "ref": "sal",
+      "unit": "qb"
+    },
+    {
+      "ref": "pimenta-preta",
+      "unit": "qb"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Refogar a cebola e o alho",
+      "text": "Num fio de azeite, em lume médio, até a cebola amolecer.",
+      "durationMinutes": 5,
+      "ingredientRefs": [
+        "cebola",
+        "dente-de-alho",
+        "azeite"
+      ]
+    },
+    {
+      "title": "Alourar a carne com as especiarias",
+      "text": "Canela, cominhos e malagueta ao mesmo tempo que a carne. Desfazer os torrões com a colher até não haver nada rosa.",
+      "durationMinutes": 7,
+      "ingredientRefs": [
+        "carne-picada-de-vaca",
+        "canela-em-po",
+        "cominhos",
+        "malagueta-em-po"
+      ]
+    },
+    {
+      "title": "Cozer tapado no tomate",
+      "text": "Tomate, concentrado, orégãos e o cubo esfarelado. Água a ferver só até cobrir, sal e pimenta, tampa e lume brando.",
+      "durationMinutes": 20,
+      "passive": true,
+      "ingredientRefs": [
+        "tomate-pelado",
+        "tomate-concentrado",
+        "oregaos",
+        "caldo-de-carne",
+        "agua",
+        "sal",
+        "pimenta-preta"
+      ]
+    },
+    {
+      "title": "Pôr o arroz a cozer",
+      "text": "Noutro tacho, em água a ferver com sal, enquanto o chili acaba. Escorrer e reservar.",
+      "durationMinutes": 12,
+      "passive": true,
+      "ingredientRefs": [
+        "arroz-agulha",
+        "agua",
+        "sal"
+      ]
+    },
+    {
+      "title": "Engrossar e saltear os pimentos",
+      "text": "Chili destapado, em lume brando, 10 minutos. Ao lado, os pimentos numa frigideira com azeite, 5 minutos, ainda firmes. Aquecer o feijão e desligar tudo.",
+      "durationMinutes": 10,
+      "ingredientRefs": [
+        "pimento-vermelho",
+        "azeite",
+        "feijao-encarnado-cozido"
+      ]
+    },
+    {
+      "title": "Repartir pelas caixas",
+      "text": "Chili, arroz, feijão e pimentos lado a lado em quatro caixas, coentros por cima. Fechar já frio; dura 4 dias no frigorífico.",
+      "durationMinutes": 5,
+      "ingredientRefs": [
+        "arroz-agulha",
+        "feijao-encarnado-cozido",
+        "pimento-vermelho",
+        "coentros"
+      ]
+    }
+  ],
+  "nutrition": {
+    "method": "estimado",
+    "calories": 500,
+    "proteinGrams": 30,
+    "carbsGrams": 59,
+    "fatGrams": 15,
+    "saturatedFatGrams": 5,
+    "fibreGrams": 8,
+    "saltGrams": 1.8
+  },
+  "source": {
+    "kind": "web",
+    "title": "Chilli Beef Meal Prep Recipe",
+    "author": "Warren Nash",
+    "url": "https://www.warrennash.co.uk/recipes/chillibeefmealpreprecipe"
+  },
+  "notes": "Chegou pelo vídeo do YouTube https://www.youtube.com/watch?v=Y24wix62oCM; os passos vieram do site do autor. A fonte põe só 60 g de arroz para as quatro doses e anuncia 293 kcal; aqui são 200 g.",
+  "createdAt": "2026-12-30",
+  "updatedAt": "2026-12-30"
+}

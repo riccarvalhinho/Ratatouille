@@ -142,6 +142,11 @@
       "group": "ocasiao"
     },
     {
+      "id": "meal-prep",
+      "name": "Meal prep",
+      "group": "ocasiao"
+    },
+    {
       "id": "vegetariano",
       "name": "Vegetariano",
       "group": "regime"
