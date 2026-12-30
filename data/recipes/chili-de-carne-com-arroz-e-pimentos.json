@@ -1,8 +1,8 @@
 {
   "id": "chili-de-carne-com-arroz-e-pimentos",
   "name": "Chili de carne com arroz e pimentos",
-  "description": "Carne picada magra em tomate com cominhos e canela, com feijão, pimentos salteados e um pouco de arroz ao lado. Leve para um chili.",
-  "narrative": "É um chili montado em separado e não num tacho só: a carne coze no molho, e o feijão, o arroz e os pimentos vão ao lado na caixa. As especiarias tostam com a carne antes de entrar o tomate, e a canela é o que o distingue, por isso não se salta. Vinte minutos tapado para amaciar, dez destapado para engrossar, e descansa enquanto se faz o resto. É leve de propósito: a fonte põe só 60 g de arroz para as quatro doses, que é um acompanhamento simbólico. Para um prato mais composto, o triplo do arroz cabe bem. Dura quatro dias no frigorífico.",
+  "description": "Carne picada magra em tomate com cominhos e canela, com feijão, pimentos salteados e arroz ao lado.",
+  "narrative": "É um chili montado em separado e não num tacho só: a carne coze no molho, e o feijão, o arroz e os pimentos vão ao lado na caixa. As especiarias tostam com a carne antes de entrar o tomate, e a canela é o que o distingue, por isso não se salta. Vinte minutos tapado para amaciar, dez destapado para engrossar, e descansa enquanto se faz o resto. O arroz são 50 g em cru por pessoa, e não os 60 a 70 de um prato sem mais nada, porque o feijão já conta como acompanhamento. Dura quatro dias no frigorífico.",
   "image": "media/recipes/chili-de-carne-com-arroz-e-pimentos.jpg",
   "imageCredit": {
     "author": "Warren Nash",
@@ -102,7 +102,7 @@
     },
     {
       "ref": "arroz-agulha",
-      "quantity": 60,
+      "quantity": 200,
       "unit": "g"
     },
     {
@@ -201,9 +201,9 @@
   ],
   "nutrition": {
     "method": "estimado",
-    "calories": 380,
-    "proteinGrams": 28,
-    "carbsGrams": 32,
+    "calories": 500,
+    "proteinGrams": 30,
+    "carbsGrams": 59,
     "fatGrams": 15,
     "saturatedFatGrams": 5,
     "fibreGrams": 8,
@@ -215,7 +215,7 @@
     "author": "Warren Nash",
     "url": "https://www.warrennash.co.uk/recipes/chillibeefmealpreprecipe"
   },
-  "notes": "Chegou pelo vídeo do YouTube https://www.youtube.com/watch?v=Y24wix62oCM; os passos vieram do site do autor. A fonte anuncia 293 kcal por dose, com carne muito magra.",
+  "notes": "Chegou pelo vídeo do YouTube https://www.youtube.com/watch?v=Y24wix62oCM; os passos vieram do site do autor. A fonte põe só 60 g de arroz para as quatro doses e anuncia 293 kcal; aqui são 200 g.",
   "createdAt": "2026-12-30",
   "updatedAt": "2026-12-30"
 }

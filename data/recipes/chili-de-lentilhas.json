@@ -1,8 +1,8 @@
 {
   "id": "chili-de-lentilhas",
   "name": "Chili de lentilhas",
-  "description": "Lentilhas, grão e dois feijões em tomate, com milho e especiarias, na panela de cozedura lenta. Seis doses que vão ao congelador.",
-  "narrative": "É a receita de menos trabalho desta leva: um refogado de cinco minutos e o resto é a panela de cozedura lenta que faz, quatro horas no máximo ou seis no mínimo. Não leva carne e não lhe faz falta, porque entre lentilhas, grão e dois feijões tem mais de vinte gramas de proteína por dose. O mel não é para adoçar, é para cortar a acidez do tomate. É também a única pensada para o congelador: aguenta até seis meses, descongela no frigorífico e aquece-se. As natas azedas, o cheddar e o cebolinho vão só na tigela. Sem eles e com açúcar em vez de mel, é vegan.",
+  "description": "Lentilhas, grão e dois feijões em tomate, com milho e especiarias, num tacho só. Seis doses que vão ao congelador.",
+  "narrative": "Um refogado, e depois o tacho trabalha quase sozinho. As lentilhas cozem primeiro no caldo, sem o tomate: a acidez atrasa-as, e juntas desde o início ainda estariam duras quando o resto já estivesse pronto. O feijão, o grão e o milho vêm cozidos e só entram na segunda metade, para não se desfazerem. Não leva carne e não lhe faz falta, porque entre lentilhas, grão e dois feijões tem mais de vinte gramas de proteína por dose. O açúcar não é para adoçar, é para cortar a acidez do tomate. É a receita desta leva pensada para o congelador: aguenta até seis meses, descongela no frigorífico e aquece-se.",
   "image": "media/recipes/chili-de-lentilhas.jpg",
   "imageCredit": {
     "author": "Tasty (Chris Salicrup e Claire Nolan)",
@@ -17,7 +17,9 @@
     "meal-prep",
     "conforto",
     "vegetariano",
-    "sem-gluten"
+    "sem-gluten",
+    "vegan",
+    "sem-lactose"
   ],
   "methods": [
     "tacho"
@@ -25,13 +27,11 @@
   "weight": "equilibrado",
   "timing": {
     "prepMinutes": 15,
-    "cookMinutes": 245
+    "cookMinutes": 55
   },
   "equipment": [
     "placa",
-    "frigideira",
-    "slow-cooker",
-    "ralador"
+    "tacho"
   ],
   "ingredients": [
     {
@@ -123,7 +123,7 @@
       "unit": "ccha"
     },
     {
-      "ref": "mel",
+      "ref": "acucar",
       "quantity": 2,
       "unit": "csopa"
     },
@@ -131,18 +131,6 @@
       "ref": "sal",
       "quantity": 1,
       "unit": "ccha"
-    },
-    {
-      "ref": "natas-azedas",
-      "unit": "qb",
-      "note": "para servir",
-      "optional": true
-    },
-    {
-      "ref": "queijo-cheddar",
-      "unit": "qb",
-      "note": "ralado, para servir",
-      "optional": true
     },
     {
       "ref": "cebolinho",
@@ -153,66 +141,64 @@
   ],
   "steps": [
     {
-      "title": "Refogar a cebola e o alho",
-      "text": "Azeite em lume médio-alto. Cebola até ficar translúcida, depois o alho, só um minuto. Passar para a panela de cozedura lenta.",
-      "durationMinutes": 7,
+      "title": "Refogar com as especiarias",
+      "text": "Azeite em lume médio-alto num tacho grande. Cebola até ficar translúcida, depois o alho e todas as especiarias, um minuto a mexer. Queimadas, amargam.",
+      "durationMinutes": 8,
       "ingredientRefs": [
         "azeite",
         "cebola",
-        "dente-de-alho"
-      ]
-    },
-    {
-      "title": "Juntar tudo na panela lenta",
-      "text": "Feijões, grão, milho, lentilhas, tomate, concentrado, as especiarias, o sal, o mel e o caldo. Mexer até o concentrado se desfazer.",
-      "durationMinutes": 8,
-      "ingredientRefs": [
-        "feijao-preto-cozido",
-        "feijao-encarnado-cozido",
-        "grao-de-bico-cozido",
-        "milho-doce-em-conserva",
-        "lentilha-castanha",
-        "tomate-pelado",
-        "tomate-concentrado",
+        "dente-de-alho",
         "tempero-chili",
         "cominhos",
         "colorau",
         "coentros-em-po",
-        "malagueta-em-po",
-        "sal",
-        "mel",
+        "malagueta-em-po"
+      ]
+    },
+    {
+      "title": "Cozer as lentilhas no caldo",
+      "text": "Levantar fervura, tapar e baixar o lume, até estarem quase macias mas ainda inteiras.",
+      "durationMinutes": 20,
+      "passive": true,
+      "ingredientRefs": [
+        "lentilha-castanha",
         "caldo-de-legumes"
       ]
     },
     {
-      "title": "Deixar cozer devagar",
-      "text": "Tapado, 4 horas no máximo ou 6 no mínimo. Pronto quando as lentilhas se esmagarem entre os dedos.",
-      "durationMinutes": 240,
-      "passive": true,
+      "title": "Juntar o tomate e os feijões",
+      "text": "Tomate, concentrado, feijões, grão, milho, açúcar e sal. Lume brando, meio destapado, a mexer de vez em quando para não pegar. Pronto quando as lentilhas se esmagarem entre os dedos; se secar antes, um pouco de água.",
+      "durationMinutes": 27,
       "ingredientRefs": [
+        "tomate-pelado",
+        "tomate-concentrado",
+        "feijao-preto-cozido",
+        "feijao-encarnado-cozido",
+        "grao-de-bico-cozido",
+        "milho-doce-em-conserva",
+        "acucar",
+        "sal",
         "lentilha-castanha"
       ]
     },
     {
       "title": "Servir ou congelar",
-      "text": "Natas azedas, cheddar e cebolinho só na tigela. O resto congela sem eles, em caixas bem fechadas, até 6 meses. Descongelar no frigorífico.",
+      "text": "Cebolinho só na tigela. O resto congela-se já frio, em caixas bem fechadas, até 6 meses. Descongelar no frigorífico.",
       "durationMinutes": 5,
       "ingredientRefs": [
-        "natas-azedas",
-        "queijo-cheddar",
         "cebolinho"
       ]
     }
   ],
   "nutrition": {
     "method": "estimado",
-    "calories": 470,
-    "proteinGrams": 25,
+    "calories": 440,
+    "proteinGrams": 23,
     "carbsGrams": 78,
-    "fatGrams": 8,
-    "saturatedFatGrams": 2,
+    "fatGrams": 6,
+    "saturatedFatGrams": 1,
     "fibreGrams": 20,
-    "saltGrams": 2.5
+    "saltGrams": 2.4
   },
   "source": {
     "kind": "web",
@@ -220,7 +206,7 @@
     "author": "Tasty (Chris Salicrup e Claire Nolan)",
     "url": "https://tasty.co/recipe/freezer-prep-protein-packed-chili"
   },
-  "notes": "Veio diretamente da página do Tasty. No Notion estava como vegan, mas a fonte leva mel, natas azedas e cheddar.",
+  "notes": "Veio da página do Tasty, que a faz em panela de cozedura lenta (4 horas no máximo); adaptada a tacho cá em casa, por testar. A fonte leva mel e serve com natas azedas e cheddar: trocou-se o mel por açúcar e tirou-se o resto, para ser vegan. A fotografia ainda mostra as natas e o queijo.",
   "createdAt": "2026-12-30",
   "updatedAt": "2026-12-30"
 }
