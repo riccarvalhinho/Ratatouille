@@ -1,0 +1,236 @@
+{
+  "id": "quinoa-com-legumes-frescos-e-humus",
+  "name": "Quinoa com legumes frescos e húmus",
+  "description": "Quinoa tostada e cozida em caldo com limão e ervas, salada fresca de pepino e tomate-cereja, e húmus feito em casa. Come-se fria.",
+  "narrative": "São três coisas simples numa caixa. O húmus é de grão cozido e faz-se no processador, sem tahini. A quinoa tosta em seco no azeite antes de levar líquido, e é isso que lhe dá sabor a noz em vez de a deixar a saber a água; depois coze em caldo com tomilho, estragão, salsa e sumo de limão. A salada não vai ao lume. Come-se fria, o que faz dela a melhor desta leva para levar para fora de casa. O feta é o único ingrediente que não é vegetal: sem ele, o prato fica vegan. Dura três dias no frigorífico, e o húmus sozinho dura quatro.",
+  "image": "media/recipes/quinoa-com-legumes-frescos-e-humus.jpg",
+  "imageCredit": {
+    "author": "Tasty (Isabel Castillo)",
+    "license": "Todos os direitos reservados",
+    "sourceUrl": "https://tasty.co/recipe/mediterranean-meal-prep"
+  },
+  "servings": 4,
+  "labels": [
+    "prato-principal",
+    "legumes",
+    "leguminosas",
+    "mediterranica",
+    "meal-prep",
+    "dia-a-dia",
+    "vegetariano",
+    "sem-gluten"
+  ],
+  "methods": [
+    "tacho"
+  ],
+  "weight": "leve",
+  "timing": {
+    "prepMinutes": 20,
+    "cookMinutes": 25
+  },
+  "equipment": [
+    "placa",
+    "frigideira",
+    "processador-de-alimentos",
+    "taca"
+  ],
+  "ingredients": [
+    {
+      "ref": "grao-de-bico-cozido",
+      "quantity": 250,
+      "unit": "g",
+      "note": "escorrido e passado por água"
+    },
+    {
+      "ref": "dente-de-alho",
+      "quantity": 1,
+      "unit": "un",
+      "note": "picado"
+    },
+    {
+      "ref": "colorau",
+      "quantity": 0.25,
+      "unit": "ccha"
+    },
+    {
+      "ref": "cominhos",
+      "quantity": 0.25,
+      "unit": "ccha"
+    },
+    {
+      "ref": "limao",
+      "quantity": 2.5,
+      "unit": "un",
+      "note": "em sumo"
+    },
+    {
+      "ref": "azeite",
+      "quantity": 5,
+      "unit": "csopa"
+    },
+    {
+      "ref": "malagueta-em-po",
+      "quantity": 1,
+      "unit": "pitada",
+      "note": "ou em flocos, para o húmus"
+    },
+    {
+      "ref": "quinoa",
+      "quantity": 180,
+      "unit": "g",
+      "note": "passada por água e escorrida"
+    },
+    {
+      "ref": "caldo-de-legumes",
+      "quantity": 480,
+      "unit": "ml"
+    },
+    {
+      "ref": "tomilho",
+      "quantity": 0.25,
+      "unit": "ccha",
+      "note": "seco"
+    },
+    {
+      "ref": "estragao-seco",
+      "quantity": 0.25,
+      "unit": "ccha"
+    },
+    {
+      "ref": "salsa",
+      "unit": "qb",
+      "note": "picada"
+    },
+    {
+      "ref": "pepino",
+      "quantity": 1,
+      "unit": "un",
+      "note": "pequeno, em rodelas"
+    },
+    {
+      "ref": "tomate-cereja",
+      "quantity": 75,
+      "unit": "g",
+      "note": "em metades"
+    },
+    {
+      "ref": "azeitona",
+      "unit": "qb",
+      "note": "pretas, picadas"
+    },
+    {
+      "ref": "cebola-roxa",
+      "quantity": 0.5,
+      "unit": "un",
+      "note": "picada"
+    },
+    {
+      "ref": "queijo-feta",
+      "unit": "qb",
+      "note": "esfarelado; sem ele fica vegan",
+      "optional": true
+    },
+    {
+      "ref": "agua",
+      "quantity": 2,
+      "unit": "csopa"
+    },
+    {
+      "ref": "sal",
+      "unit": "qb"
+    },
+    {
+      "ref": "pimenta-preta",
+      "unit": "qb"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Tostar a quinoa",
+      "text": "Uma colher de azeite em lume médio numa frigideira larga com tampa. Mexer até ficar dourada clara.",
+      "durationMinutes": 4,
+      "ingredientRefs": [
+        "quinoa",
+        "azeite"
+      ]
+    },
+    {
+      "title": "Cozer em caldo e ervas",
+      "text": "Caldo, tomilho, estragão, um pouco de salsa, sumo de um limão e sal. Quando ferver, tapar e baixar o lume até o líquido desaparecer.",
+      "durationMinutes": 18,
+      "passive": true,
+      "ingredientRefs": [
+        "caldo-de-legumes",
+        "tomilho",
+        "estragao-seco",
+        "salsa",
+        "limao",
+        "sal"
+      ]
+    },
+    {
+      "title": "Triturar o húmus",
+      "text": "No processador: grão, alho, colorau, cominhos, sumo de meio limão, duas colheres de azeite, a água e sal. Até ficar cremoso, sem grumos. Uma colher de azeite e a malagueta por cima.",
+      "durationMinutes": 8,
+      "ingredientRefs": [
+        "grao-de-bico-cozido",
+        "dente-de-alho",
+        "colorau",
+        "cominhos",
+        "limao",
+        "azeite",
+        "agua",
+        "sal",
+        "malagueta-em-po"
+      ]
+    },
+    {
+      "title": "Temperar os legumes frescos",
+      "text": "Pepino, tomate, azeitonas e cebola numa taça com salsa, a última colher de azeite, sumo do limão que resta, sal e pimenta.",
+      "durationMinutes": 8,
+      "ingredientRefs": [
+        "pepino",
+        "tomate-cereja",
+        "azeitona",
+        "cebola-roxa",
+        "salsa",
+        "azeite",
+        "limao",
+        "sal",
+        "pimenta-preta"
+      ]
+    },
+    {
+      "title": "Repartir por quatro caixas",
+      "text": "Quinoa já fria de um lado, legumes e húmus do outro, feta sobre os legumes. Dura 3 dias no frigorífico e come-se sem aquecer.",
+      "durationMinutes": 5,
+      "ingredientRefs": [
+        "quinoa",
+        "pepino",
+        "tomate-cereja",
+        "azeitona",
+        "queijo-feta",
+        "grao-de-bico-cozido"
+      ]
+    }
+  ],
+  "nutrition": {
+    "method": "estimado",
+    "calories": 480,
+    "proteinGrams": 14,
+    "carbsGrams": 50,
+    "fatGrams": 25,
+    "saturatedFatGrams": 5,
+    "fibreGrams": 9,
+    "saltGrams": 1.8
+  },
+  "source": {
+    "kind": "web",
+    "title": "Mediterranean Meal Prep",
+    "author": "Tasty (Isabel Castillo)",
+    "url": "https://tasty.co/recipe/mediterranean-meal-prep"
+  },
+  "notes": "Chegou pelo vídeo \"6 Easy Meal Prep Ideas\" da Goodful (https://www.youtube.com/watch?v=bs7ZTz0Xw0w); as quantidades vieram da página da receita no Tasty. No Notion estava como vegan, mas leva feta, que aqui fica opcional.",
+  "createdAt": "2026-12-30",
+  "updatedAt": "2026-12-30"
+}
