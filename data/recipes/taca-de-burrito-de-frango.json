@@ -1,0 +1,203 @@
+{
+  "id": "taca-de-burrito-de-frango",
+  "name": "Taça de burrito de frango",
+  "description": "Frango assado com molho salsa, pimentos e cebola roxa no mesmo tabuleiro, sobre arroz integral, com feijão preto, milho e cheddar. Quatro caixas para a semana.",
+  "narrative": "É um burrito sem a tortilha. O que faz funcionar a receita é o tabuleiro único: o frango assa por baixo do molho salsa, que o impede de secar, e os pimentos e a cebola assam ao lado, no tempero que escorre. O arroz integral demora tanto como o forno, por isso começa primeiro e acaba ao mesmo tempo. O frango descansa dez minutos antes de se cortar, para os sucos ficarem na carne e não no fundo da caixa. O feijão, o milho e o queijo entram frios, tal como vêm. Aguenta quatro dias no frigorífico; a lima espreme-se só na hora de comer. O tempero para tacos compra-se feito, ou faz-se com cominhos, colorau, orégãos, alho em pó e uma ponta de malagueta.",
+  "image": "media/recipes/taca-de-burrito-de-frango.jpg",
+  "imageCredit": {
+    "author": "Tasty (Scott Loitsch)",
+    "license": "Todos os direitos reservados",
+    "sourceUrl": "https://tasty.co/recipe/weekday-meal-prep-chicken-burrito-bowls"
+  },
+  "servings": 4,
+  "labels": [
+    "prato-principal",
+    "aves",
+    "massa-e-arroz",
+    "mexicana",
+    "meal-prep",
+    "dia-a-dia"
+  ],
+  "methods": [
+    "forno",
+    "tacho"
+  ],
+  "weight": "substancial",
+  "timing": {
+    "prepMinutes": 15,
+    "cookMinutes": 35
+  },
+  "equipment": [
+    "forno",
+    "placa",
+    "tacho",
+    "tabuleiro-de-forno",
+    "folha-de-aluminio",
+    "ralador"
+  ],
+  "ingredients": [
+    {
+      "ref": "peito-de-frango",
+      "quantity": 500,
+      "unit": "g",
+      "note": "2 peitos grandes, sem pele nem osso"
+    },
+    {
+      "ref": "pimento-vermelho",
+      "quantity": 3,
+      "unit": "un",
+      "note": "às tiras; podem ser de várias cores"
+    },
+    {
+      "ref": "cebola-roxa",
+      "quantity": 1,
+      "unit": "un",
+      "note": "grande, às tiras"
+    },
+    {
+      "ref": "azeite",
+      "quantity": 2,
+      "unit": "csopa"
+    },
+    {
+      "ref": "tempero-para-tacos",
+      "quantity": 1,
+      "unit": "csopa"
+    },
+    {
+      "ref": "molho-salsa-mexicano",
+      "quantity": 450,
+      "unit": "g"
+    },
+    {
+      "ref": "arroz-integral",
+      "quantity": 200,
+      "unit": "g",
+      "note": "em cru"
+    },
+    {
+      "ref": "feijao-preto-cozido",
+      "quantity": 250,
+      "unit": "g",
+      "note": "escorrido e passado por água"
+    },
+    {
+      "ref": "milho-doce-em-conserva",
+      "quantity": 285,
+      "unit": "g",
+      "note": "escorrido"
+    },
+    {
+      "ref": "queijo-cheddar",
+      "quantity": 110,
+      "unit": "g",
+      "note": "ralado"
+    },
+    {
+      "ref": "lima",
+      "quantity": 1,
+      "unit": "un",
+      "note": "em gomos"
+    },
+    {
+      "ref": "coentros",
+      "unit": "qb"
+    },
+    {
+      "ref": "agua",
+      "unit": "qb"
+    },
+    {
+      "ref": "sal",
+      "unit": "qb"
+    },
+    {
+      "ref": "pimenta-preta",
+      "unit": "qb"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pôr o arroz integral ao lume",
+      "text": "Em água a ferver com sal, tapado e em lume brando, até o grão ficar macio. Escorrer se sobrar água.",
+      "durationMinutes": 30,
+      "passive": true,
+      "ingredientRefs": [
+        "arroz-integral",
+        "agua",
+        "sal"
+      ]
+    },
+    {
+      "title": "Montar o tabuleiro",
+      "text": "Forno a aquecer. Tabuleiro forrado com alumínio, frango ao centro, pimentos e cebola à volta. Azeite por cima de tudo, tempero para tacos dos dois lados do frango, sal e pimenta só nos legumes.",
+      "durationMinutes": 12,
+      "temperatureC": 200,
+      "ingredientRefs": [
+        "peito-de-frango",
+        "pimento-vermelho",
+        "cebola-roxa",
+        "azeite",
+        "tempero-para-tacos",
+        "sal",
+        "pimenta-preta"
+      ]
+    },
+    {
+      "title": "Assar com o molho salsa",
+      "text": "Uma camada generosa de molho sobre cada peito, guardando o resto para as caixas. Está pronto quando o centro do frango já não tiver rosa.",
+      "durationMinutes": 25,
+      "temperatureC": 200,
+      "passive": true,
+      "ingredientRefs": [
+        "molho-salsa-mexicano",
+        "peito-de-frango"
+      ]
+    },
+    {
+      "title": "Descansar e fatiar o frango",
+      "text": "Dez minutos fora do forno antes de lhe tocar com a faca. Cortar em tiras.",
+      "durationMinutes": 10,
+      "passive": true,
+      "ingredientRefs": [
+        "peito-de-frango"
+      ]
+    },
+    {
+      "title": "Encher as quatro caixas",
+      "text": "Arroz no fundo, depois feijão, milho, o resto do molho, cheddar, pimentos, cebola e frango. Coentros e um gomo de lima por cima. Fechar já frio; dura 4 dias no frigorífico.",
+      "durationMinutes": 8,
+      "ingredientRefs": [
+        "arroz-integral",
+        "feijao-preto-cozido",
+        "milho-doce-em-conserva",
+        "molho-salsa-mexicano",
+        "queijo-cheddar",
+        "pimento-vermelho",
+        "cebola-roxa",
+        "peito-de-frango",
+        "coentros",
+        "lima"
+      ]
+    }
+  ],
+  "nutrition": {
+    "method": "estimado",
+    "calories": 690,
+    "proteinGrams": 45,
+    "carbsGrams": 75,
+    "fatGrams": 21,
+    "saturatedFatGrams": 8,
+    "fibreGrams": 12,
+    "saltGrams": 2.6
+  },
+  "source": {
+    "kind": "web",
+    "title": "Weekday Meal-Prep Chicken Burrito Bowls",
+    "author": "Tasty (Scott Loitsch)",
+    "url": "https://tasty.co/recipe/weekday-meal-prep-chicken-burrito-bowls"
+  },
+  "notes": "Chegou pelo vídeo \"6 Easy Meal Prep Ideas\" da Goodful (https://www.youtube.com/watch?v=bs7ZTz0Xw0w), que não diz as quantidades todas: vieram da página da receita no Tasty. A fonte pede 3 chávenas de arroz já cozido, convertidas para 200 g em cru.",
+  "createdAt": "2026-12-30",
+  "updatedAt": "2026-12-30"
+}
