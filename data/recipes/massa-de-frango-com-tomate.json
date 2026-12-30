@@ -1,0 +1,196 @@
+{
+  "id": "massa-de-frango-com-tomate",
+  "name": "Massa de frango com tomate",
+  "description": "Penne em molho de tomate com chouriço e pimento, e peito de frango grelhado aos cubos. Come-se quente ou fria.",
+  "narrative": "O sabor vem de 50 gramas de chouriço, que largam a gordura no refogado e temperam o molho inteiro. O frango grelha-se à parte e só se junta no fim, para não secar a cozer no tomate. Enquanto o molho apura quinze minutos faz-se tudo o resto, por isso no total fica-se pouco mais de meia hora na cozinha. A massa tira-se um minuto antes, porque ainda vai beber molho na caixa. É uma dose contida, 150 gramas de massa para quatro, pensada para almoço. Dura quatro dias no frigorífico e come-se bem fria.",
+  "image": "media/recipes/massa-de-frango-com-tomate.jpg",
+  "imageCredit": {
+    "author": "Warren Nash",
+    "license": "Todos os direitos reservados",
+    "sourceUrl": "https://www.warrennash.co.uk/recipes/chickentomatopastamealpreprecipe"
+  },
+  "servings": 4,
+  "labels": [
+    "prato-principal",
+    "aves",
+    "massa-e-arroz",
+    "meal-prep",
+    "dia-a-dia",
+    "sem-lactose"
+  ],
+  "methods": [
+    "tacho",
+    "grelhador"
+  ],
+  "weight": "equilibrado",
+  "timing": {
+    "prepMinutes": 10,
+    "cookMinutes": 25
+  },
+  "equipment": [
+    "placa",
+    "tacho",
+    "panela-grande",
+    "grelhador",
+    "escorredor"
+  ],
+  "ingredients": [
+    {
+      "ref": "massa-penne",
+      "quantity": 150,
+      "unit": "g"
+    },
+    {
+      "ref": "peito-de-frango",
+      "quantity": 2,
+      "unit": "un"
+    },
+    {
+      "ref": "chourico",
+      "quantity": 50,
+      "unit": "g",
+      "note": "em cubos de 1 cm"
+    },
+    {
+      "ref": "cebola",
+      "quantity": 1,
+      "unit": "un",
+      "note": "picada fina"
+    },
+    {
+      "ref": "dente-de-alho",
+      "quantity": 2,
+      "unit": "un",
+      "note": "picados"
+    },
+    {
+      "ref": "pimento-vermelho",
+      "quantity": 1,
+      "unit": "un",
+      "note": "em cubos de 1 cm"
+    },
+    {
+      "ref": "azeite",
+      "quantity": 1,
+      "unit": "csopa"
+    },
+    {
+      "ref": "tomate-pelado",
+      "quantity": 400,
+      "unit": "g",
+      "note": "em pedaços"
+    },
+    {
+      "ref": "tomate-concentrado",
+      "quantity": 1,
+      "unit": "csopa"
+    },
+    {
+      "ref": "oregaos",
+      "quantity": 1,
+      "unit": "csopa"
+    },
+    {
+      "ref": "malagueta-em-po",
+      "quantity": 0.25,
+      "unit": "ccha"
+    },
+    {
+      "ref": "caldo-de-legumes",
+      "quantity": 1,
+      "unit": "un",
+      "note": "cubo"
+    },
+    {
+      "ref": "salsa",
+      "unit": "qb",
+      "note": "picada"
+    },
+    {
+      "ref": "agua",
+      "unit": "qb"
+    },
+    {
+      "ref": "sal",
+      "unit": "qb"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Refogar com o chouriço",
+      "text": "Azeite em lume médio com a cebola, o alho, o pimento e o chouriço, até a gordura ficar cor de laranja.",
+      "durationMinutes": 5,
+      "ingredientRefs": [
+        "azeite",
+        "cebola",
+        "dente-de-alho",
+        "pimento-vermelho",
+        "chourico"
+      ]
+    },
+    {
+      "title": "Apurar o molho de tomate",
+      "text": "Tomate, concentrado, orégãos, malagueta, o cubo esfarelado e sal. Um pouco de água a ferver e lume brando até engrossar.",
+      "durationMinutes": 15,
+      "passive": true,
+      "ingredientRefs": [
+        "tomate-pelado",
+        "tomate-concentrado",
+        "oregaos",
+        "malagueta-em-po",
+        "caldo-de-legumes",
+        "agua",
+        "sal"
+      ]
+    },
+    {
+      "title": "Grelhar o frango",
+      "text": "Enquanto o molho apura, em grelhador bem quente, virando a meio. O centro não pode ter rosa. Cortar em pedaços.",
+      "durationMinutes": 12,
+      "ingredientRefs": [
+        "peito-de-frango",
+        "sal"
+      ]
+    },
+    {
+      "title": "Cozer a penne",
+      "text": "Em água a ferver com sal, um minuto a menos do que diz o pacote. Escorrer.",
+      "durationMinutes": 10,
+      "passive": true,
+      "ingredientRefs": [
+        "massa-penne",
+        "agua",
+        "sal"
+      ]
+    },
+    {
+      "title": "Envolver e dividir",
+      "text": "Fora do lume, massa e frango no molho. Quatro caixas, salsa por cima. Fechar já frio; dura 4 dias no frigorífico.",
+      "durationMinutes": 5,
+      "ingredientRefs": [
+        "massa-penne",
+        "peito-de-frango",
+        "salsa"
+      ]
+    }
+  ],
+  "nutrition": {
+    "method": "estimado",
+    "calories": 360,
+    "proteinGrams": 30,
+    "carbsGrams": 37,
+    "fatGrams": 9,
+    "saturatedFatGrams": 3,
+    "fibreGrams": 5,
+    "saltGrams": 2
+  },
+  "source": {
+    "kind": "web",
+    "title": "Chicken & Tomato Pasta Meal Prep Recipe",
+    "author": "Warren Nash",
+    "url": "https://www.warrennash.co.uk/recipes/chickentomatopastamealpreprecipe"
+  },
+  "notes": "Chegou pelo vídeo do YouTube https://www.youtube.com/watch?v=5vFTLCIBAmI; os passos vieram do site do autor. A fonte anuncia 321 kcal por dose.",
+  "createdAt": "2026-12-30",
+  "updatedAt": "2026-12-30"
+}
